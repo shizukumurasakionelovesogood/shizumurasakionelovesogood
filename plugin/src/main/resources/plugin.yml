@@ -1,0 +1,21 @@
+name: CatViewPlugin
+version: '${project.version}'
+main: com.catview.CatViewPlugin
+api-version: '1.21'
+author: CatView
+description: Web-based server management plugin
+
+commands:
+  catview:
+    description: CatView plugin commands
+    usage: /<command>
+    permission: catview.admin
+
+permissions:
+  catview.admin:
+    description: Full access to CatView plugin
+    default: op
+  catview.use:
+    description: Use CatView web interface
+    default: true
+
